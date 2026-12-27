@@ -1,0 +1,1 @@
+Write your expected last line like this: Plan: _ to add, _ to change, _ to destroy. Fill in the three gaps. Then name each value in main.tf that is not in the ticket.

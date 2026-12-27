@@ -1,0 +1,1 @@
+The ticket has one sentence in bold letters. Which line of main.tf does it speak about?

@@ -1,0 +1,1 @@
+The guard stands inside the curly brackets of the resource, as in the example. If the draft still gets a plan without an error, check the place and save the file.
